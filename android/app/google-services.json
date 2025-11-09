@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "108101755277",
+    "project_id": "geoken-db7a5",
+    "storage_bucket": "geoken-db7a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:108101755277:android:646e7d7018a8dbe5591dc4",
+        "android_client_info": {
+          "package_name": "com.example.geoken"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLdgYmapDiIZ3uCfrm_RjfHWFSip1o5oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
